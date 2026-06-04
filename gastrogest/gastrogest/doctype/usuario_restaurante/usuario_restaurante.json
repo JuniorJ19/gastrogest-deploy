@@ -1,0 +1,76 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "field:id_empleado",
+ "creation": "2026-05-12 10:06:08.716010",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "section_break_qimi",
+  "id_empleado",
+  "nombre_completo",
+  "correo_electr\u00f3nico",
+  "rol"
+ ],
+ "fields": [
+  {
+   "fieldname": "section_break_qimi",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "id_empleado",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "ID Empleado",
+   "reqd": 1,
+   "unique": 1
+  },
+  {
+   "fieldname": "nombre_completo",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Nombre Completo",
+   "reqd": 1
+  },
+  {
+   "fieldname": "correo_electr\u00f3nico",
+   "fieldtype": "Data",
+   "label": "Correo Electr\u00f3nico",
+   "unique": 1
+  },
+  {
+   "fieldname": "rol",
+   "fieldtype": "Select",
+   "label": "Rol",
+   "options": "Camarero\nCocinero\nGerente"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-05-12 10:11:02.794948",
+ "modified_by": "Administrator",
+ "module": "Gastrogest",
+ "name": "Usuario Restaurante",
+ "naming_rule": "By fieldname",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}
